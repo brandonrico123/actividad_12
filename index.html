@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simulador de Alcancía Digital</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <h1>Simulador de Alcancía Digital</h1>
+
+    <div class="contenedor">
+
+        <section class="bloque">
+            <h2>Ahorrar dinero</h2>
+            <label for="montoDeposito">Selecciona una moneda o billete:</label>
+            <select id="montoDeposito">
+                <option value="1">$1</option>
+                <option value="2">$2</option>
+                <option value="5">$5</option>
+                <option value="10">$10</option>
+                <option value="20">$20</option>
+                <option value="50">$50</option>
+                <option value="100">$100</option>
+                <option value="200">$200</option>
+                <option value="500">$500</option>
+            </select>
+            <button id="btnDepositar">Ahorrar</button>
+        </section>
+
+        <section class="bloque">
+            <h2>Retirar dinero</h2>
+            <label for="montoRetiro">Cantidad a retirar:</label>
+            <input type="number" id="montoRetiro" min="1" placeholder="Ej. 50">
+            <button id="btnRetirar">Retirar</button>
+        </section>
+
+        <section class="bloque">
+            <h2>Saldo actual</h2>
+            <p id="saldoActual">$0</p>
+        </section>
+
+        <section class="bloque">
+            <h2>Movimientos guardados</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Tipo</th>
+                        <th>Cantidad</th>
+                        <th>Fecha y hora</th>
+                    </tr>
+                </thead>
+                <tbody id="tablaMovimientos"></tbody>
+            </table>
+        </section>
+
+    </div>
+
+    <script src="javaScript/miScript.js"></script>
+</body>
+</html>
